@@ -1,0 +1,19 @@
+# Raw data (downloaded by the script, about 932 MB; not redistributed here)
+swiss-dwellings-v3.0.0.zip
+*.zip.part
+*.zip.corrupt
+swiss_dwellings_raw/
+
+# New run outputs (copy a run into results/ to publish it)
+JAARD_outputs_*/
+JAARD_outputs_*.zip
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Office temporary files
+~$*
