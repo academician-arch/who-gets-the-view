@@ -1,0 +1,13 @@
+model,outcome,label,resid_skew,resid_excess_kurtosis,jarque_bera_p,breusch_pagan_LM,breusch_pagan_p,cooks_d_max,n_cooks_d_gt_4_over_n
+A_OLS_apartment_cluster,green,Visible greenery,2.1179413,8.3620415,0,210.68381,1.8992522e-40,0.11822041,201
+D_LMM_extended,green,Visible greenery,1.6365615,9.2401038,0,,,,
+A_OLS_apartment_cluster,sky,Visible sky,2.1049457,12.939121,0,344.17798,1.0741447e-68,0.093951249,227
+D_LMM_extended,sky,Visible sky,1.7694864,13.871163,0,,,,
+A_OLS_apartment_cluster,green_share,Greenery share of green + built view,0.36293035,-1.1531965,5.5702195e-73,76.388646,8.4007904e-13,0.010333343,98
+D_LMM_extended,green_share,Greenery share of green + built view,0.129032,0.61027085,8.2304066e-18,,,,
+A_OLS_apartment_cluster,sun_winter_noon,"Daylight, 21 December 12:00",0.65457937,1.2060738,4.8813749e-127,158.75956,1.3442075e-29,0.064670931,249
+D_LMM_extended,sun_winter_noon,"Daylight, 21 December 12:00",0.30897221,1.8767831,2.3002225e-156,,,,
+A_OLS_apartment_cluster,sun_equinox_noon,"Daylight, 21 March 12:00",0.8190861,1.7620335,1.7735847e-231,124.73146,1.4329588e-22,0.084603854,247
+D_LMM_extended,sun_equinox_noon,"Daylight, 21 March 12:00",0.52849513,2.0566578,6.9363969e-214,,,,
+A_OLS_apartment_cluster,noise_night,Night-time road traffic noise,-0.22150191,-0.29412347,5.3436987e-12,116.8411,5.9150379e-21,0.014822402,238
+D_LMM_extended,noise_night,Night-time road traffic noise,-0.67618109,2.1599412,1.2883811e-259,,,,

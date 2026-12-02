@@ -1,0 +1,10 @@
+subtype,other_side,n_openings,total_length_m
+DOOR,exterior,11,14.027433
+DOOR,interior,20470,18155.58
+DOOR,outdoor area,8090,9996.5782
+ENTRANCE_DOOR,exterior,132,142.45687
+ENTRANCE_DOOR,interior,618,589.92769
+ENTRANCE_DOOR,outdoor area,11,11.880826
+WINDOW,exterior,18964,29186.055
+WINDOW,interior,564,689.04575
+WINDOW,outdoor area,6165,9237.3167

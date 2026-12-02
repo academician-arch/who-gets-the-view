@@ -1,0 +1,5 @@
+room_type,n_rooms,area_median,compactness_median,windows_median,win_ratio_median,elevation_median,southness_median,multi_aspect_share,private_outdoor_share
+Living room,1009,26.377569,0.67963243,2,0.10578231,5.8,0.27305743,0.32111001,0.76610505
+Bedroom/study,2356,14.077196,0.75297403,1,0.10262275,5.8,0,0.058573854,0.16086587
+Kitchen,1001,8.3796415,0.72652942,1,0.082943648,5.8,0,0.032967033,0.22977023
+Dining,40,11.65402,0.74827838,1,0.098728605,8.7,0,0.15,0.3

@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived data, please cite it as below, together with the article and the Swiss Dwellings dataset."
+title: "Who gets the view? Analysis code and results"
+type: software
+version: "2.0.2"
+date-released: "2026-12-02"
+license: MIT
+repository-code: "https://github.com/academician-arch/who-gets-the-view"
+abstract: >-
+  Analysis code, analysis sample and full results for the article "Who gets the view? A data-driven analysis
+  of daylight, nature views and quietness across room functions in residential interiors". A single Python
+  script downloads and verifies the Swiss Dwellings dataset (v3.0.0), draws one apartment per building,
+  derives window orientation and other plan attributes from the floor-plan geometry, and runs mixed models,
+  within-apartment comparisons with site-cluster bootstrap intervals, equivalence tests and robustness checks.
+authors:
+  - family-names: Bal
+    given-names: Hakan
+    affiliation: Antalya Bilim University
+    email: hakan.bal@antalya.edu.tr
+  - family-names: Koyuncu
+    given-names: Ferhat
+    affiliation: Antalya Bilim University
+    email: ferhat.koyuncu@antalya.edu.tr
+  - family-names: Polat
+    given-names: Ayşan Ilgın
+    affiliation: Antalya Bilim University
+    email: ilgin.polat@antalya.edu.tr
+keywords:
+  - residential interiors
+  - window view
+  - daylight
+  - road traffic noise
+  - floor plan analysis
+  - mixed models
+  - Swiss Dwellings
+references:
+  - type: dataset
+    title: "Swiss Dwellings: A large dataset of apartment models including aggregated geolocation-based simulation results covering viewshed, natural light, traffic noise, centrality and geometric analysis"
+    version: "3.0.0"
+    doi: "10.5281/zenodo.7788422"
+    license: CC-BY-4.0
+    year: 2022
+    authors:
+      - family-names: Standfest
+        given-names: Matthias
+      - name: "et al."

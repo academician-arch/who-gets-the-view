@@ -1,0 +1,41 @@
+variable,group,n_apartments,median,q1,q3,mean,sd
+habitable_rooms,"Eligible, not sampled",30188,4,4,5,4.3056181,1.6862448
+habitable_rooms,Excluded (no living room or no bedroom/study),13767,4,2,5,3.5802281,1.427179
+habitable_rooms,Main sample,1000,4,4,5,4.406,1.0364546
+habitable_rooms,SMD: main sample vs eligible not sampled,,,,,0.07172275,
+habitable_rooms,SMD: eligible vs excluded,,,,,0.46915263,
+habitable_area_m2,"Eligible, not sampled",30188,66.737595,55.964121,78.493202,68.236412,30.348503
+habitable_area_m2,Excluded (no living room or no bedroom/study),13767,50.923733,34.682116,64.96838,51.156677,23.961475
+habitable_area_m2,Main sample,1000,68.391396,56.787741,80.49091,70.847717,22.199684
+habitable_area_m2,SMD: main sample vs eligible not sampled,,,,,0.098213189,
+habitable_area_m2,SMD: eligible vs excluded,,,,,0.63059004,
+elevation_m,"Eligible, not sampled",30188,5.8,2.9,8.7,6.7010922,6.4152397
+elevation_m,Excluded (no living room or no bedroom/study),13767,5.8,2.9,8.7,6.7146575,6.5719232
+elevation_m,Main sample,1000,5.8,2.9,8.7,5.49481,4.8467754
+elevation_m,SMD: main sample vs eligible not sampled,,,,,-0.21217357,
+elevation_m,SMD: eligible vs excluded,,,,,-0.008069772,
+floors,"Eligible, not sampled",30188,1,1,1,1.0422022,0.22038992
+floors,Excluded (no living room or no bedroom/study),13767,1,1,1,1.0180867,0.14675937
+floors,Main sample,1000,1,1,1,1.099,0.36787815
+floors,SMD: main sample vs eligible not sampled,,,,,0.18730463,
+floors,SMD: eligible vs excluded,,,,,0.13576976,
+green_sr,"Eligible, not sampled",30188,0.0029852276,0.0010623351,0.0058020006,0.0041273297,0.0042929193
+green_sr,Excluded (no living room or no bedroom/study),13767,0.003131757,0.00098701392,0.0068134707,0.004765722,0.0052535203
+green_sr,Main sample,1000,0.002574706,0.00084724787,0.0053614966,0.0037171454,0.0037963791
+green_sr,SMD: main sample vs eligible not sampled,,,,,-0.10122354,
+green_sr,SMD: eligible vs excluded,,,,,-0.13599741,
+sky_sr,"Eligible, not sampled",30188,0.0039058155,0.0014792347,0.0071377443,0.0048819706,0.0045228014
+sky_sr,Excluded (no living room or no bedroom/study),13767,0.0033337052,0.0010119058,0.006533446,0.004478388,0.0044566109
+sky_sr,Main sample,1000,0.0035089485,0.0012370905,0.0061030615,0.0042355452,0.0040958365
+sky_sr,SMD: main sample vs eligible not sampled,,,,,-0.14982267,
+sky_sr,SMD: eligible vs excluded,,,,,0.08538361,
+winter_daylight_klx,"Eligible, not sampled",30188,0.38497975,0.25263739,0.54139136,0.42256212,0.26245147
+winter_daylight_klx,Excluded (no living room or no bedroom/study),13767,0.35603726,0.21435877,0.52411482,0.39191088,0.25316799
+winter_daylight_klx,Main sample,1000,0.36085343,0.22919326,0.51254064,0.39813823,0.26754209
+winter_daylight_klx,SMD: main sample vs eligible not sampled,,,,,-0.092162521,
+winter_daylight_klx,SMD: eligible vs excluded,,,,,0.11579,
+night_noise_dBA,"Eligible, not sampled",30188,26.635391,19.708595,34.156606,26.881121,11.088544
+night_noise_dBA,Excluded (no living room or no bedroom/study),13767,28.298029,20.288733,36.049606,27.552107,12.307851
+night_noise_dBA,Main sample,1000,26.373215,19.111049,33.794221,26.338444,11.39812
+night_noise_dBA,SMD: main sample vs eligible not sampled,,,,,-0.048261986,
+night_noise_dBA,SMD: eligible vs excluded,,,,,-0.058741228,

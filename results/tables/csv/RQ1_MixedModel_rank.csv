@@ -1,0 +1,17 @@
+outcome,label,set,wald_chi2_rank,p_rank,r2_marginal_function_rank,share_site_rank,share_apartment_rank,p_rank_holm
+green,Visible greenery,main,102.13705,5.3944054e-22,0.01032628,0.36188855,0.19078909,2.6972027e-21
+sky,Visible sky,main,25.21747,1.3905437e-05,0.003170007,0.27287813,0.20411991,2.7810874e-05
+green_share,Greenery share of green + built view,main,5.3887577,0.14544562,0.00050701944,0.46810526,0.14338139,0.14544562
+sun_winter_noon,"Daylight, 21 December 12:00",main,234.06694,1.8258448e-50,0.028820771,0.29363316,0.13682462,1.0955069e-49
+sun_equinox_noon,"Daylight, 21 March 12:00",main,96.777476,7.6609956e-21,0.013223047,0.24881415,0.15029317,3.0643983e-20
+noise_night,Night-time road traffic noise,main,39.328781,1.478456e-08,0.0038580664,0.47480901,0.090793101,4.435368e-08
+water,Visible water,supplementary,45.860074,6.0736104e-10,0.0058768158,0.26249823,0.17944408,4.2515273e-09
+buildings,Visible buildings,supplementary,183.94408,1.2407266e-39,0.019244097,0.41139163,0.11465203,1.1166539e-38
+green_grey_ratio,Green-to-grey ratio,supplementary,8.1743075,0.042543361,0.00079910635,0.42499716,0.15802855,0.042543361
+sun_summer_noon,"Daylight, 21 June 12:00",supplementary,24.594065,1.8772027e-05,0.0038789287,0.20928265,0.14747329,7.5088107e-05
+sun_winter_mean,"Daylight, 21 December (mean of time steps)",supplementary,292.81833,3.5646887e-63,0.035594008,0.29432918,0.13325436,3.5646887e-62
+sun_equinox_mean,"Daylight, 21 March (mean of time steps)",supplementary,155.92763,1.3864542e-33,0.019891109,0.24751882,0.17666998,1.1091634e-32
+sun_summer_mean,"Daylight, 21 June (mean of time steps)",supplementary,35.79982,8.2548252e-08,0.0048512752,0.24310411,0.18556738,4.1274126e-07
+noise_day,Daytime road traffic noise,supplementary,42.753694,2.7758999e-09,0.0043407592,0.45879188,0.091413081,1.6655399e-08
+noise_train_day,"Noise, train day",supplementary,16.005555,0.0011310147,0.001320637,0.54604292,0.10057726,0.003393044
+noise_train_night,"Noise, train night",supplementary,12.157375,0.0068630518,0.0010003441,0.5621255,0.085903883,0.013726104

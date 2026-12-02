@@ -1,0 +1,41 @@
+{
+  "title": "Who gets the view? Analysis code and results",
+  "upload_type": "software",
+  "version": "2.0.2",
+  "description": "<p>Analysis code, analysis sample and full results for the article <em>Who gets the view? A data-driven analysis of daylight, nature views and quietness across room functions in residential interiors</em> (Bal, Koyuncu &amp; Polat, revised version submitted to the International Journal of Arts, Architecture &amp; Design, JAARD).</p><p>A single Python script (<code>jaard_analysis.py</code>, version 2.0.2) downloads and verifies the Swiss Dwellings dataset v3.0.0 (Standfest et al., 2022; doi:10.5281/zenodo.7788422), draws one apartment per building (1,000 apartments, 4,406 habitable rooms, 617 sites), derives window orientation, balcony doors and building configuration from the floor-plan geometry, and runs linear mixed models with random intercepts for sites and apartments, within-apartment comparisons with site-cluster bootstrap intervals, equivalence tests, alternative model specifications and robustness checks.</p><p>The <code>results/</code> folder contains the outputs of the run reported in the article: the room-level analysis sample and sampled apartment identifiers, all result tables (Excel and CSV), the figures (PNG and PDF), floor plans, a plain-text summary and the run log. The code is released under the MIT licence; the files in <code>results/data/</code> are derived from Swiss Dwellings and are licensed under CC BY 4.0.</p>",
+  "creators": [
+    {
+      "name": "Bal, Hakan",
+      "affiliation": "Antalya Bilim University"
+    },
+    {
+      "name": "Koyuncu, Ferhat",
+      "affiliation": "Antalya Bilim University"
+    },
+    {
+      "name": "Polat, Ayşan Ilgın",
+      "affiliation": "Antalya Bilim University"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "residential interiors",
+    "window view",
+    "daylight",
+    "road traffic noise",
+    "floor plan analysis",
+    "mixed models",
+    "Swiss Dwellings"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.7788422",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "Results produced with Python 3.10.6, NumPy 1.26.2, pandas 2.3.3, SciPy 1.15.3, Matplotlib 3.10.9, openpyxl 3.1.5 and statsmodels 0.15.0 (cross-check only)."
+}

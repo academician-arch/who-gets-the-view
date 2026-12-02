@@ -1,0 +1,97 @@
+outcome,label,scale,group_1,group_2,estimate,se,z,p,ci_low,ci_high,p_holm,set
+green,Visible greenery,log1p,Living room,Bedroom/study,0.00088870095,0.00013715481,6.4795462,9.1998917e-11,0.00061988245,0.0011575194,5.519935e-10,main
+green,Visible greenery,log1p,Living room,Kitchen,0.00078947692,0.00016099209,4.9038243,9.3988547e-07,0.00047393823,0.0011050156,4.6994274e-06,main
+green,Visible greenery,log1p,Living room,Dining,-0.001084334,0.00062816698,-1.7261875,0.084313686,-0.0023155186,0.00014685067,0.16862737,main
+green,Visible greenery,log1p,Bedroom/study,Kitchen,-9.9224026e-05,0.00013750018,-0.72162831,0.47052303,-0.00036871944,0.00017027138,0.47052303,main
+green,Visible greenery,log1p,Bedroom/study,Dining,-0.0019730349,0.00062199201,-3.1721226,0.0015132908,-0.0031921169,-0.000753953,0.0060531634,main
+green,Visible greenery,log1p,Kitchen,Dining,-0.0018738109,0.00062831526,-2.9822782,0.0028611188,-0.0031052862,-0.00064233562,0.0085833565,main
+sky,Visible sky,log1p,Living room,Bedroom/study,0.0006489069,0.00015982857,4.0600181,4.9068921e-05,0.00033564865,0.00096216514,0.0002453446,main
+sky,Visible sky,log1p,Living room,Kitchen,-8.9268139e-05,0.00018768282,-0.47563298,0.63433587,-0.00045711971,0.00027858343,0.63433587,main
+sky,Visible sky,log1p,Living room,Dining,-0.0013824104,0.00072991933,-1.8939222,0.058235344,-0.002813026,4.820521e-05,0.17470603,main
+sky,Visible sky,log1p,Bedroom/study,Kitchen,-0.00073817503,0.00016023281,-4.6068906,4.0873492e-06,-0.0010522256,-0.00042412449,2.4524095e-05,main
+sky,Visible sky,log1p,Bedroom/study,Dining,-0.0020313173,0.00072271451,-2.8106773,0.0049437342,-0.0034478117,-0.00061482286,0.019774937,main
+sky,Visible sky,log1p,Kitchen,Dining,-0.0012931422,0.00073008788,-1.7712145,0.076525036,-0.0027240882,0.0001378037,0.17470603,main
+green_share,Greenery share of green + built view,none,Living room,Bedroom/study,-0.02838241,0.0079266161,-3.5806464,0.00034274517,-0.043918292,-0.012846528,0.002056471,main
+green_share,Greenery share of green + built view,none,Living room,Kitchen,-0.016174281,0.0093857244,-1.7232853,0.084836938,-0.034569963,0.0022214005,0.42418469,main
+green_share,Greenery share of green + built view,none,Living room,Dining,-0.0232234,0.036696698,-0.63284713,0.52683347,-0.095147607,0.048700806,1,main
+green_share,Greenery share of green + built view,none,Bedroom/study,Kitchen,0.012208129,0.0080719408,1.5124155,0.13042819,-0.0036125847,0.028028842,0.52171276,main
+green_share,Greenery share of green + built view,none,Bedroom/study,Dining,0.0051590096,0.036354976,0.14190656,0.88715381,-0.066095433,0.076413453,1,main
+green_share,Greenery share of green + built view,none,Kitchen,Dining,-0.0070491189,0.036733672,-0.19189802,0.84782209,-0.079045792,0.064947554,1,main
+sun_winter_noon,"Daylight, 21 December 12:00",log1p,Living room,Bedroom/study,0.087195683,0.0058751246,14.841504,7.8966061e-50,0.07568065,0.098710716,4.7379637e-49,main
+sun_winter_noon,"Daylight, 21 December 12:00",log1p,Living room,Kitchen,0.082147581,0.0068990396,11.907104,1.0868705e-32,0.068625712,0.09566945,5.4343523e-32,main
+sun_winter_noon,"Daylight, 21 December 12:00",log1p,Living room,Dining,-0.042524366,0.026869624,-1.5826186,0.11350843,-0.095187861,0.010139129,0.22701685,main
+sun_winter_noon,"Daylight, 21 December 12:00",log1p,Bedroom/study,Kitchen,-0.0050481021,0.0058899351,-0.85707262,0.39140475,-0.016592163,0.0064959586,0.39140475,main
+sun_winter_noon,"Daylight, 21 December 12:00",log1p,Bedroom/study,Dining,-0.12972005,0.026604662,-4.875839,1.0834697e-06,-0.18186423,-0.077575869,4.3338789e-06,main
+sun_winter_noon,"Daylight, 21 December 12:00",log1p,Kitchen,Dining,-0.12467195,0.026875898,-4.6388012,3.504359e-06,-0.17734774,-0.071996155,1.0513077e-05,main
+sun_equinox_noon,"Daylight, 21 March 12:00",log1p,Living room,Bedroom/study,0.05214248,0.0069011995,7.5555677,4.1703688e-14,0.038616378,0.065668583,2.5022213e-13,main
+sun_equinox_noon,"Daylight, 21 March 12:00",log1p,Living room,Kitchen,0.04788212,0.0081078624,5.9056405,3.5127933e-09,0.031991002,0.063773239,1.7563966e-08,main
+sun_equinox_noon,"Daylight, 21 March 12:00",log1p,Living room,Dining,-0.078615217,0.031483885,-2.4969986,0.012524945,-0.1403225,-0.016907936,0.02504989,main
+sun_equinox_noon,"Daylight, 21 March 12:00",log1p,Bedroom/study,Kitchen,-0.0042603598,0.0069186567,-0.61577846,0.53804075,-0.017820678,0.0092999582,0.53804075,main
+sun_equinox_noon,"Daylight, 21 March 12:00",log1p,Bedroom/study,Dining,-0.1307577,0.031172054,-4.194709,2.7322214e-05,-0.1918538,-0.069661593,0.00010928885,main
+sun_equinox_noon,"Daylight, 21 March 12:00",log1p,Kitchen,Dining,-0.12649734,0.031491091,-4.0169246,5.8962576e-05,-0.18821874,-0.064775934,0.00017688773,main
+noise_night,Night-time road traffic noise,none,Living room,Bedroom/study,1.5665782,0.32912844,4.7597777,1.9380632e-06,0.9214983,2.2116581,9.6903161e-06,main
+noise_night,Night-time road traffic noise,none,Living room,Kitchen,2.4868856,0.38650124,6.4343533,1.240001e-10,1.729357,3.2444141,7.4400058e-10,main
+noise_night,Night-time road traffic noise,none,Living room,Dining,0.37076124,1.5085482,0.24577355,0.80585753,-2.5859389,3.3274613,0.84675441,main
+noise_night,Night-time road traffic noise,none,Bedroom/study,Kitchen,0.92030737,0.32995235,2.789213,0.0052836305,0.27361265,1.5670021,0.021134522,main
+noise_night,Night-time road traffic noise,none,Bedroom/study,Dining,-1.1958169,1.4936959,-0.8005759,0.4233772,-4.1234071,1.7317732,0.84675441,main
+noise_night,Night-time road traffic noise,none,Kitchen,Dining,-2.1161243,1.5089089,-1.4024202,0.16078981,-5.0735314,0.84128281,0.48236943,main
+water,Visible water,log1p,Living room,Bedroom/study,9.0004014e-05,2.6310265e-05,3.4208706,0.00062421018,3.8436841e-05,0.00014157119,0.0037452611,supplementary
+water,Visible water,log1p,Living room,Kitchen,7.7635995e-05,3.0965121e-05,2.5072079,0.012168912,1.6945474e-05,0.00013832652,0.060844558,supplementary
+water,Visible water,log1p,Living room,Dining,7.5766e-05,0.00011967892,0.63307721,0.52668322,-0.00015880038,0.00031033238,1,supplementary
+water,Visible water,log1p,Bedroom/study,Kitchen,-1.2368018e-05,2.6376548e-05,-0.46890209,0.63913962,-6.4065103e-05,3.9329066e-05,1,supplementary
+water,Visible water,log1p,Bedroom/study,Dining,-1.4238014e-05,0.000118478,-0.12017433,0.90434505,-0.00024645062,0.0002179746,1,supplementary
+water,Visible water,log1p,Kitchen,Dining,-1.8699955e-06,0.00011970618,-0.015621546,0.98753632,-0.00023648979,0.0002327498,1,supplementary
+buildings,Visible buildings,log1p,Living room,Bedroom/study,0.0025522753,0.0002234121,11.424069,3.1703469e-30,0.0021143956,0.002990155,1.9022081e-29,supplementary
+buildings,Visible buildings,log1p,Living room,Kitchen,0.0024229004,0.00026244983,9.2318612,2.6596952e-20,0.0019085082,0.0029372926,1.3298476e-19,supplementary
+buildings,Visible buildings,log1p,Living room,Dining,-0.0013897955,0.0010243808,-1.3567176,0.17487095,-0.0033975449,0.00061795399,0.3497419,supplementary
+buildings,Visible buildings,log1p,Bedroom/study,Kitchen,-0.00012937491,0.00022396869,-0.57764733,0.56350225,-0.00056834547,0.00030959564,0.56350225,supplementary
+buildings,Visible buildings,log1p,Bedroom/study,Dining,-0.0039420708,0.0010142785,-3.8865762,0.00010166801,-0.0059300201,-0.0019541214,0.00040667204,supplementary
+buildings,Visible buildings,log1p,Kitchen,Dining,-0.0038126958,0.0010246288,-3.7210507,0.00019839559,-0.0058209314,-0.0018044602,0.00059518677,supplementary
+green_grey_ratio,Green-to-grey ratio,none,Living room,Bedroom/study,-0.14382942,0.05969163,-2.4095409,0.015972607,-0.26082287,-0.026835977,0.095835643,supplementary
+green_grey_ratio,Green-to-grey ratio,none,Living room,Kitchen,-0.16626214,0.070087017,-2.3722245,0.017681344,-0.30363017,-0.02889411,0.095835643,supplementary
+green_grey_ratio,Green-to-grey ratio,none,Living room,Dining,0.08489419,0.27281521,0.31117836,0.75566503,-0.44981379,0.61960217,1,supplementary
+green_grey_ratio,Green-to-grey ratio,none,Bedroom/study,Kitchen,-0.022432717,0.059842432,-0.37486306,0.70776231,-0.13972173,0.094856294,1,supplementary
+green_grey_ratio,Green-to-grey ratio,none,Bedroom/study,Dining,0.22872361,0.27012523,0.84673175,0.39714466,-0.30071212,0.75815934,1,supplementary
+green_grey_ratio,Green-to-grey ratio,none,Kitchen,Dining,0.25115633,0.27287856,0.92039597,0.35736587,-0.28367583,0.78598848,1,supplementary
+sun_summer_noon,"Daylight, 21 June 12:00",log1p,Living room,Bedroom/study,0.0032919039,0.0067258578,0.48944,0.62453022,-0.0098905352,0.016474343,1,supplementary
+sun_summer_noon,"Daylight, 21 June 12:00",log1p,Living room,Kitchen,0.0011519253,0.0079072572,0.1456795,0.8841744,-0.014346014,0.016649865,1,supplementary
+sun_summer_noon,"Daylight, 21 June 12:00",log1p,Living room,Dining,-0.092482374,0.030576438,-3.0246287,0.0024893852,-0.15241109,-0.032553655,0.011007103,supplementary
+sun_summer_noon,"Daylight, 21 June 12:00",log1p,Bedroom/study,Kitchen,-0.0021399786,0.0067429551,-0.3173651,0.75096659,-0.015355928,0.01107597,1,supplementary
+sun_summer_noon,"Daylight, 21 June 12:00",log1p,Bedroom/study,Dining,-0.095774278,0.030271673,-3.163825,0.0015571037,-0.15510567,-0.036442888,0.0093426224,supplementary
+sun_summer_noon,"Daylight, 21 June 12:00",log1p,Kitchen,Dining,-0.093634299,0.030583244,-3.0616209,0.0022014207,-0.15357636,-0.033692242,0.011007103,supplementary
+sun_winter_mean,"Daylight, 21 December (mean of time steps)",log1p,Living room,Bedroom/study,0.083039494,0.0049080599,16.919006,3.2588587e-64,0.073419873,0.092659115,1.9553152e-63,supplementary
+sun_winter_mean,"Daylight, 21 December (mean of time steps)",log1p,Living room,Kitchen,0.077883363,0.0057633088,13.513654,1.2990922e-41,0.066587486,0.089179241,6.4954612e-41,supplementary
+sun_winter_mean,"Daylight, 21 December (mean of time steps)",log1p,Living room,Dining,-0.031507739,0.022449273,-1.4035082,0.16046534,-0.075507506,0.012492027,0.32093067,supplementary
+sun_winter_mean,"Daylight, 21 December (mean of time steps)",log1p,Bedroom/study,Kitchen,-0.0051561307,0.0049204307,-1.0479023,0.29468362,-0.014799998,0.0044877363,0.32093067,supplementary
+sun_winter_mean,"Daylight, 21 December (mean of time steps)",log1p,Bedroom/study,Dining,-0.11454723,0.022227944,-5.1532987,2.5594382e-07,-0.1581132,-0.070981264,1.0237753e-06,supplementary
+sun_winter_mean,"Daylight, 21 December (mean of time steps)",log1p,Kitchen,Dining,-0.1093911,0.022454519,-4.8716742,1.1065653e-06,-0.15340115,-0.065381053,3.3196959e-06,supplementary
+sun_equinox_mean,"Daylight, 21 March (mean of time steps)",log1p,Living room,Bedroom/study,0.078177182,0.0070255627,11.127533,9.2150439e-29,0.064407333,0.091947032,5.5290263e-28,supplementary
+sun_equinox_mean,"Daylight, 21 March (mean of time steps)",log1p,Living room,Kitchen,0.074868552,0.0082502882,9.0746589,1.1403409e-19,0.058698284,0.091038819,5.7017047e-19,supplementary
+sun_equinox_mean,"Daylight, 21 March (mean of time steps)",log1p,Living room,Dining,-0.064031764,0.032107158,-1.9943143,0.046117718,-0.12696064,-0.0011028908,0.092235437,supplementary
+sun_equinox_mean,"Daylight, 21 March (mean of time steps)",log1p,Bedroom/study,Kitchen,-0.0033086308,0.0070433025,-0.46975559,0.63852964,-0.01711325,0.010495989,0.63852964,supplementary
+sun_equinox_mean,"Daylight, 21 March (mean of time steps)",log1p,Bedroom/study,Dining,-0.14220895,0.031790313,-4.4733421,7.7006419e-06,-0.20451681,-0.079901078,3.0802568e-05,supplementary
+sun_equinox_mean,"Daylight, 21 March (mean of time steps)",log1p,Kitchen,Dining,-0.13890032,0.032114608,-4.3251444,1.5243198e-05,-0.20184379,-0.075956841,4.5729593e-05,supplementary
+sun_summer_mean,"Daylight, 21 June (mean of time steps)",log1p,Living room,Bedroom/study,0.0299888,0.0063601918,4.7150779,2.416183e-06,0.017523053,0.042454546,1.4497098e-05,supplementary
+sun_summer_mean,"Daylight, 21 June (mean of time steps)",log1p,Living room,Kitchen,0.023635553,0.0074688302,3.1645589,0.0015531821,0.008996915,0.038274191,0.0046595464,supplementary
+sun_summer_mean,"Daylight, 21 June (mean of time steps)",log1p,Living room,Dining,-0.077562841,0.029063266,-2.6687586,0.0076132144,-0.13452579,-0.020599887,0.015226429,supplementary
+sun_summer_mean,"Daylight, 21 June (mean of time steps)",log1p,Bedroom/study,Kitchen,-0.0063532464,0.0063762565,-0.99639128,0.31906007,-0.01885048,0.0061439868,0.31906007,supplementary
+sun_summer_mean,"Daylight, 21 June (mean of time steps)",log1p,Bedroom/study,Dining,-0.10755164,0.028776457,-3.7374872,0.00018586856,-0.16395246,-0.05115082,0.00092934281,supplementary
+sun_summer_mean,"Daylight, 21 June (mean of time steps)",log1p,Kitchen,Dining,-0.10119839,0.029070004,-3.4811965,0.00049917919,-0.15817455,-0.044222234,0.0019967168,supplementary
+noise_day,Daytime road traffic noise,none,Living room,Bedroom/study,1.7818793,0.3851683,4.6262356,3.7237168e-06,1.0269633,2.5367953,1.8618584e-05,supplementary
+noise_day,Daytime road traffic noise,none,Living room,Kitchen,3.187171,0.4525125,7.0432773,1.8776999e-12,2.3002628,4.0740792,1.1266199e-11,supplementary
+noise_day,Daytime road traffic noise,none,Living room,Dining,0.13353282,1.7621436,0.075778627,0.93959522,-3.3202051,3.5872708,0.93959522,supplementary
+noise_day,Daytime road traffic noise,none,Bedroom/study,Kitchen,1.4052917,0.3861346,3.6393831,0.00027329195,0.64848183,2.1621016,0.0010931678,supplementary
+noise_day,Daytime road traffic noise,none,Bedroom/study,Dining,-1.6483465,1.744728,-0.94475845,0.34478221,-5.0679504,1.7712575,0.68956441,supplementary
+noise_day,Daytime road traffic noise,none,Kitchen,Dining,-3.0536382,1.7625589,-1.7325028,0.083184081,-6.5081902,0.40091376,0.24955224,supplementary
+noise_train_day,"Noise, train day",none,Living room,Bedroom/study,0.66824268,0.22906176,2.9173035,0.0035307199,0.21928988,1.1171955,0.021184319,supplementary
+noise_train_day,"Noise, train day",none,Living room,Kitchen,0.23767464,0.26862063,0.88479667,0.3762663,-0.28881212,0.7641614,1,supplementary
+noise_train_day,"Noise, train day",none,Living room,Dining,0.23243897,1.055325,0.22025344,0.82567378,-1.8359601,2.300838,1,supplementary
+noise_train_day,"Noise, train day",none,Bedroom/study,Kitchen,-0.43056804,0.22963254,-1.8750306,0.060788516,-0.88063955,0.019503472,0.30394258,supplementary
+noise_train_day,"Noise, train day",none,Bedroom/study,Dining,-0.43580371,1.0450461,-0.41701864,0.67666478,-2.4840565,1.612449,1,supplementary
+noise_train_day,"Noise, train day",none,Kitchen,Dining,-0.0052356685,1.0555875,-0.0049599568,0.99604254,-2.0741492,2.0636778,1,supplementary
+noise_train_night,"Noise, train night",none,Living room,Bedroom/study,0.56855986,0.19457011,2.9221337,0.0034764226,0.18720946,0.94991026,0.020858536,supplementary
+noise_train_night,"Noise, train night",none,Living room,Kitchen,0.21303593,0.22813729,0.93380583,0.35040406,-0.23410494,0.66017681,1,supplementary
+noise_train_night,"Noise, train night",none,Living room,Dining,0.55683454,0.89672724,0.62096312,0.53462389,-1.2007185,2.3143876,1,supplementary
+noise_train_night,"Noise, train night",none,Bedroom/study,Kitchen,-0.35552393,0.1950551,-1.8226846,0.068351169,-0.7378249,0.026777037,0.34175584,supplementary
+noise_train_night,"Noise, train night",none,Bedroom/study,Dining,-0.01172532,0.88800113,-0.013204172,0.9894649,-1.7521756,1.7287249,1,supplementary
+noise_train_night,"Noise, train night",none,Kitchen,Dining,0.34379861,0.89695066,0.38329713,0.70149947,-1.4141924,2.1017896,1,supplementary

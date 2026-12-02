@@ -1,0 +1,4 @@
+test,statistic,estimate,ci_low,ci_high,chi2,df,p_chi2_naive,note,expected_if_independent
+Median split (2 x 2): quiet & green,odds ratio,0.81,0.64866066,1.0043105,6.5263158,1,0.010628989,OR > 1: quiet rooms are more often green; the chi-square p ignores clustering,
+Median split (2 x 2): share quiet & green,observed share,0.23684211,0.20914644,0.26535173,,,,,0.25
+Tertile split (3 x 3),Cramer's V,0.068060453,0.040321965,0.11324039,21.827045,4,0.00021694893,"standardised residual, quietest and greenest third: -3.02; noisiest and greyest third: -0.61",

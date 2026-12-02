@@ -1,0 +1,9 @@
+question,tests,family,correction
+RQ1,Mixed-model Wald tests of room function,6 main outcomes (supplementary outcomes form a separate family),Holm
+RQ1,Pairwise contrasts between room functions,up to 6 contrasts within each outcome,Holm
+RQ1,Kruskal-Wallis (descriptive) and Dunn,6 main outcomes; Dunn within each outcome,Holm
+RQ2,Wilcoxon signed-rank tests,16 paired outcomes (main and supplementary together),Holm
+RQ2,"Room attributes (orientation, openness)",5 attributes,Holm
+RQ3,Regression coefficients,terms within each model and outcome,Holm (column p_holm_within_model)
+RQ4,Spearman and partial Spearman correlations,6 correlations each,Holm
+RQ4,Quadrant comparisons,"window ratio, elevation, area, southness",Holm

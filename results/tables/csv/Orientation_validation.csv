@@ -1,0 +1,4 @@
+check,expected,rho,ci_low,ci_high,n_rooms,note,rotation_deg
+"Eastness vs morning minus afternoon daylight, 21 March",positive,0.864584,0.85155708,0.87637971,3789,"morning steps 0800, 1000; afternoon steps 1600, 1800; log(1 + klx)",
+"Southness vs daylight, 21 December 12:00 (partial, controlling window ratio)",positive,0.27019283,0.23161691,0.30857612,3789,,
+Rotation of plan azimuths that best matches the daylight pattern,close to 0,0.864584,,,,rho at 0 degrees = 0.865; at 180 degrees = -0.865,0

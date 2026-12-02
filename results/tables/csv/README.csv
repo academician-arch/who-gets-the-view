@@ -1,0 +1,53 @@
+sheet,description
+README,Description of the sheets in this workbook.
+Workflow_counts,Counts at each step from the full dataset to the analysis sample (Figure 1).
+Sample_characteristics,"Characteristics of the analysis sample (Table 4, Panel A)."
+Sample_room_types,"Rooms and median area, compactness, windows, window ratio, elevation, orientation and outdoor access by room function (Table 4, Panel B)."
+Site_clustering,Number of sites by number of sampled apartments per site.
+Representativeness,"Sampled, eligible-but-not-sampled and excluded apartments compared: medians, IQR and standardised mean differences (SMD)."
+Variables,"Variable dictionary: name, label, unit, role and source column."
+Column_map,Columns requested from and found in simulations.csv.
+Dataset_columns,"All columns of simulations.csv, grouped (view, sun, noise, layout, connectivity)."
+Geometry_entity_types,Entity types and subtypes in geometries.csv with row counts.
+Room_type_mapping,Mapping of raw room labels to room functions.
+Missingness,Missing values per variable in the analysis sample.
+Opening_types,Openings matched to sampled rooms by subtype and by what lies on the other side of the wall.
+Geometry_check,"Checks of the geometry-derived window variables against the dataset (coordinates, matching)."
+Orientation_validation,"Window orientation checked against the simulated daylight: eastness versus morning minus afternoon light, southness versus winter noon light, and the best-fitting rotation."
+Orientation_rotation_scan,Spearman correlation of rotated eastness with morning minus afternoon daylight for rotations of 0 to 355 degrees (0 = coordinates as documented).
+RQ1_Descriptives,Descriptive statistics of the main outcomes by room function (Table 5).
+RQ1_KruskalWallis,Kruskal-Wallis tests (descriptive; ignore clustering) with eta-squared (H); Holm-adjusted p.
+RQ1_Dunn,"Dunn pairwise comparisons, Holm-adjusted within each outcome (descriptive)."
+RQ1_MixedModel,"Mixed models (random intercepts for sites and apartments): Wald test of room function, marginal and conditional R2, variance shares; Holm-adjusted within main and supplementary sets."
+RQ1_Contrasts,"Pairwise contrasts between room functions from the mixed models, Holm-adjusted within outcome."
+RQ1_MixedModel_rank,The same mixed models on rank-transformed outcomes (robustness to non-normality).
+Variance_partition,"Variance shares of sites, apartments and rooms (null model) and of room function in the full model (Figure 7)."
+Statsmodels_crosscheck,"NumPy mixed model and cluster-robust OLS compared with statsmodels, when installed."
+RQ2_Paired,"Living room versus bedroom/study within apartments: Wilcoxon, rank-biserial r, probability of superiority, 95% CIs from a bootstrap that resamples sites; Holm across all paired outcomes (Table 6)."
+RQ2_Equivalence,Equivalence tests: 90% site-cluster CI of the median difference within +/- the smallest effect size of interest (SESOI).
+RQ2_Room_attributes,"Orientation, multi-aspect windows, window ratio and outdoor access of living rooms versus bedrooms/studies."
+RQ3_Models,"Coefficients of all specifications: A = submitted OLS (apartment clusters), B = OLS (site clusters), C = mixed model with base predictors, D = mixed model with extended predictors (main model, Table 7), E = median regression, F = fractional logit (greenery share), G to I = alternative depth and openness measures."
+RQ3_Model_fit,"Fit of every specification: R2 (OLS), marginal and conditional R2 and variance components (mixed models)."
+RQ3_Diagnostics,"Residual diagnostics: skewness, kurtosis, Jarque-Bera, Breusch-Pagan and Cook's distance."
+RQ3_VIF,Variance inflation factors of the base and extended predictor sets.
+Closeness_validation,Closeness centrality compared with walking distance to the entrance and betweenness.
+Closeness_by_room,Median closeness and distance to the entrance by room function.
+RQ4_Spearman,"Spearman correlations of night-time noise with view and daylight in bedrooms/studies, with 95% site-cluster bootstrap CIs."
+RQ4_Partial_Spearman,"Partial Spearman correlations controlling for window ratio, elevation and southness."
+RQ4_Independence,"Is quiet-and-green more or less frequent than expected? Odds ratio (median split), observed versus expected share and Cramer's V (tertiles), with site-cluster bootstrap CIs."
+RQ4_Tertiles,Cross-tabulation of noise tertiles by greenery tertiles.
+RQ4_Quadrants,"Quiet/noisy by green/grey quadrants of bedrooms/studies: observed and expected shares, medians."
+RQ4_Quadrant_tests,"Window ratio, elevation, area and southness across quadrants: mixed-model Wald tests (Holm) and Kruskal-Wallis (descriptive)."
+Sensitivity,"Core results in every robustness variant (samples, room labels, view statistic, daylight timing)."
+Sensitivity_rrb,Rank-biserial r (living room minus bedroom/study) by variant and outcome.
+Daylight_by_time,Living room versus bedroom/study at every simulated daylight time step (Figure S3).
+Test_families,Families of tests and the multiplicity correction applied to each.
+Supp_Descriptives,Descriptive statistics of the supplementary outcomes by room function.
+Supp_KruskalWallis,Kruskal-Wallis tests of the supplementary outcomes.
+Spearman_matrix,Values shown in Figure S1.
+Exemplar_apartments,Identifiers of the exemplar apartments in Figure 4.
+Exemplar_rooms,Living rooms and bedrooms/studies of the exemplar apartments with their attributes.
+Plan_index,List of the floor-plan images drawn.
+Warnings,Warnings raised during the run (empty if none).
+Run_info,"Run information: date, package versions, settings and MD5 checksum."
+NOTE,"Values are stored as numbers. View outcomes are in steradians (sr), daylight in kilolux (klx) and noise in dB(A). Mixed-model coefficients of view and daylight are on the log(1 + y) scale. The same tables are saved as CSV files in tables/csv."

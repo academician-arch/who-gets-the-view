@@ -1,0 +1,14 @@
+variant_group,variant,green,sky,green_share,sun_winter_noon,sun_equinox_noon,noise_night
+sampling,Main sample (seed 42),0.28900105,0.13817417,-0.13595627,0.47283405,0.27402878,0.15144638
+sampling,Second random sample (seed 2026),0.35521319,0.10635886,-0.082993085,0.43265741,0.21772949,0.24547449
+sampling,All eligible buildings (one apartment each),0.32203078,0.10752399,-0.11004003,0.43473366,0.22622797,0.19591683
+sampling,One apartment per site,0.32417823,0.071409844,0.014914921,0.37347228,0.20547981,0.19144962
+sampling,"Main sample, single-floor apartments only",0.2874888,0.14780716,-0.12484527,0.47870643,0.26757559,0.14489558
+room labels,Bedrooms/studies labelled BEDROOM only,0.24290752,0.21889979,-0.14247485,0.48027719,0.2978678,0.20543653
+room labels,Bedrooms/studies labelled ROOM only,0.31083268,0.096879214,-0.13278859,0.46279366,0.25238382,0.1141246
+room labels,Living rooms labelled LIVING_ROOM only,0.18733306,-0.049312815,-0.071912762,0.30766794,0.14675568,0.13619003
+room labels,Living rooms labelled LIVING_DINING only,0.32751963,0.19876202,-0.16402744,0.52756839,0.31760932,0.15830811
+room labels,Without dining rooms,0.28900105,0.13817417,-0.13595627,0.47283405,0.27402878,0.15144638
+measurement,View statistic: room p80 instead of median,0.1713053,0.049445445,-0.14139993,,,
+measurement,View statistic: room max instead of median,0.064182246,0.015159159,-0.13413394,,,
+measurement,Daylight: mean of time steps instead of noon,,,,0.5211802,0.37372808,

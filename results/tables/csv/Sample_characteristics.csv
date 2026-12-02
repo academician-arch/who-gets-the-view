@@ -1,0 +1,14 @@
+characteristic,value,detail
+Apartments,1000,one apartment per building
+Buildings,1000,
+Sites,617,
+Habitable rooms,4406,"living, bedroom/study, kitchen, dining"
+  Living room,1009,rooms
+  Bedroom/study,2356,rooms
+  Kitchen,1001,rooms
+  Dining,40,rooms
+Habitable rooms per apartment,4,median (IQR 4 to 5)
+Habitable floor area per apartment (m²),68.400002,median (IQR 56.8 to 80.5)
+Floor elevation (m),5.8,median (IQR 2.9 to 8.7)
+Apartments spanning more than one floor,80,
+Sites with more than one sampled apartment,200,maximum 11 apartments per site

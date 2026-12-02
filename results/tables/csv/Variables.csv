@@ -1,0 +1,34 @@
+variable,label,unit,role,source
+room,Room function,category,grouping,geometries.csv: entity_subtype (fallback: layout_area_type)
+green,Visible greenery,sr,outcome (main),view_greenery_median
+sky,Visible sky,sr,outcome (main),view_sky_median
+green_share,Greenery share of green + built view,share (0 to 1),outcome (main),green / (green + buildings)
+sun_winter_noon,"Daylight, 21 December 12:00",klx,outcome (main),sun_201812211200_median
+sun_equinox_noon,"Daylight, 21 March 12:00",klx,outcome (main),sun_201803211200_median
+noise_night,Night-time road traffic noise,dB(A),outcome (main),noise_traffic_night
+water,Visible water,sr,outcome (supplementary),view_water_median
+buildings,Visible buildings,sr,outcome (supplementary),view_buildings_median
+green_grey_ratio,Green-to-grey ratio,ratio,outcome (supplementary),green / (buildings + 0.001); after Das et al. (2025)
+sun_summer_noon,"Daylight, 21 June 12:00",klx,outcome (supplementary),sun_201806211200_median
+sun_winter_mean,"Daylight, 21 December (mean of time steps)",klx,outcome (supplementary),"mean of sun_201812211000_median, sun_201812211200_median, sun_201812211400_median, sun_201812211600_median"
+sun_equinox_mean,"Daylight, 21 March (mean of time steps)",klx,outcome (supplementary),"mean of sun_201803210800_median, sun_201803211000_median, sun_201803211200_median, sun_201803211400_median, sun_201803211600_median, sun_201803211800_median"
+sun_summer_mean,"Daylight, 21 June (mean of time steps)",klx,outcome (supplementary),"mean of sun_201806210600_median, sun_201806210800_median, sun_201806211000_median, sun_201806211200_median, sun_201806211400_median, sun_201806211600_median, sun_201806211800_median, sun_201806212000_median"
+noise_day,Daytime road traffic noise,dB(A),outcome (supplementary),noise_traffic_day
+noise_train_day,"Noise, train day",dB(A),outcome (supplementary),derived
+noise_train_night,"Noise, train night",dB(A),outcome (supplementary),derived
+win_ratio,Window-to-perimeter ratio,ratio,predictor (base),layout_window_perimeter / layout_perimeter
+area,Room area,m²,predictor (base),layout_area
+compactness,Compactness (Polsby-Popper),0 to 1,predictor (base),layout_compactness
+elevation,Floor elevation,m,predictor (base),geometries.csv: elevation
+closeness,Closeness centrality in plan,index,predictor (base),connectivity_closeness_centrality_median
+private_outdoor,Access to private outdoor space,0/1,predictor (base),layout_connects_to_private_outdoor
+southness,Window orientation: southness,-1 to 1,predictor (extended),plan geometry: length-weighted mean of -cos(azimuth)
+eastness,Window orientation: eastness,-1 to 1,predictor (extended),plan geometry: length-weighted mean of sin(azimuth)
+multi_aspect,Windows facing two or more directions,0/1,predictor (extended),plan geometry: window azimuths in two or more quadrants
+building_floors,Floors in the building,count,predictor (extended),geometries.csv: distinct floors per building
+top_floor,Apartment on the top floor,0/1,predictor (extended),geometries.csv: apartment elevation equals building maximum
+site_buildings_log,Buildings on the site (log),log count,predictor (extended),geometries.csv: buildings per site
+visible_roads,Visible roads (proximity proxy),sr,predictor (extended),view_tertiary_streets_median + view_secondary_streets_median + view_primary_streets_median + view_highways_median
+dist_entrance,Walking distance to entrance,m,alternative depth measure,connectivity_entrance_door_distance_median
+win_floor_ratio,Window-to-floor area ratio,ratio,alternative openness,plan geometry: window length x height / room area
+openness_incl_doors,Window and balcony-door length / perimeter,ratio,alternative openness,(layout_window_perimeter + balcony-door length) / layout_perimeter

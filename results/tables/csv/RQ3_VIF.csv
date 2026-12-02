@@ -1,0 +1,26 @@
+term,VIF,predictor_set,term_label
+room_living,2.7117617,base,Living room (ref. bedroom/study)
+room_kitchen,1.4235664,base,Kitchen (ref. bedroom/study)
+room_dining,1.0136724,base,Dining room (ref. bedroom/study)
+z_win_ratio,1.124703,base,Window-to-perimeter ratio (z)
+z_area,3.1942287,base,Room area (z)
+z_compactness,1.5120129,base,Compactness (Polsby-Popper) (z)
+z_elevation,1.0340195,base,Floor elevation (z)
+z_closeness,1.1605377,base,Closeness centrality in plan (z)
+private_outdoor,1.4725751,base,Access to private outdoor space
+room_living,2.7507818,extended,Living room (ref. bedroom/study)
+room_kitchen,1.4347498,extended,Kitchen (ref. bedroom/study)
+room_dining,1.0179051,extended,Dining room (ref. bedroom/study)
+z_win_ratio,1.2966057,extended,Window-to-perimeter ratio (z)
+z_area,3.2990408,extended,Room area (z)
+z_compactness,1.555978,extended,Compactness (Polsby-Popper) (z)
+z_elevation,1.7077586,extended,Floor elevation (z)
+z_closeness,1.1913358,extended,Closeness centrality in plan (z)
+private_outdoor,1.5158601,extended,Access to private outdoor space
+z_southness,1.0498557,extended,Window orientation: southness (z)
+z_eastness,1.0292318,extended,Window orientation: eastness (z)
+multi_aspect,1.4084728,extended,Windows facing two or more directions
+z_building_floors,1.4096665,extended,Floors in the building (z)
+top_floor,1.5787068,extended,Apartment on the top floor
+z_site_buildings_log,1.0555795,extended,Buildings on the site (log) (z)
+z_visible_roads,1.0651227,extended,Visible roads (proximity proxy) (z)

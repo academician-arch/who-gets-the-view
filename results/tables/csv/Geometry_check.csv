@@ -1,0 +1,7 @@
+check,value
+window_height_median_m,1.9
+rooms_with_dataset_windows,3582
+share_of_those_with_matched_window_geometry,0.9843662758235623
+spearman_window_length_geometry_vs_dataset,0.7901787590755054
+coordinate_note,"site-local coordinates in metres with +y pointing north and +x east, as documented for the dataset"
+orientation_best_rotation_deg,0

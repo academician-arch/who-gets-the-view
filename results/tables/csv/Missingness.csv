@@ -1,0 +1,30 @@
+variable,label,n_rooms,n_missing,pct_missing
+green,Visible greenery,4406,0,0
+sky,Visible sky,4406,0,0
+green_share,Greenery share of green + built view,4406,105,2.3831139
+sun_winter_noon,"Daylight, 21 December 12:00",4406,0,0
+sun_equinox_noon,"Daylight, 21 March 12:00",4406,0,0
+noise_night,Night-time road traffic noise,4406,0,0
+water,Visible water,4406,0,0
+buildings,Visible buildings,4406,0,0
+green_grey_ratio,Green-to-grey ratio,4406,0,0
+sun_summer_noon,"Daylight, 21 June 12:00",4406,0,0
+sun_winter_mean,"Daylight, 21 December (mean of time steps)",4406,0,0
+sun_equinox_mean,"Daylight, 21 March (mean of time steps)",4406,0,0
+sun_summer_mean,"Daylight, 21 June (mean of time steps)",4406,0,0
+noise_day,Daytime road traffic noise,4406,0,0
+noise_train_day,"Noise, train day",4406,0,0
+noise_train_night,"Noise, train night",4406,0,0
+win_ratio,Window-to-perimeter ratio,4406,0,0
+area,Room area,4406,0,0
+compactness,Compactness (Polsby-Popper),4406,0,0
+elevation,Floor elevation,4406,0,0
+closeness,Closeness centrality in plan,4406,0,0
+private_outdoor,Access to private outdoor space,4406,0,0
+southness,Window orientation: southness,4406,0,0
+eastness,Window orientation: eastness,4406,0,0
+multi_aspect,Windows facing two or more directions,4406,0,0
+building_floors,Floors in the building,4406,0,0
+top_floor,Apartment on the top floor,4406,0,0
+site_buildings_log,Buildings on the site (log),4406,0,0
+visible_roads,Visible roads (proximity proxy),4406,0,0

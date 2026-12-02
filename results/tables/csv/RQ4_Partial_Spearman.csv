@@ -1,0 +1,7 @@
+x,y,x_label,y_label,controls,n_rooms,n_sites,rho,p,ci_low,ci_high,p_holm
+noise_night,green,Night-time road traffic noise,Visible greenery,"win_ratio, elevation, southness",2356,617,0.082822557,5.7629777e-05,0.017201141,0.14554966,0.00011525955
+noise_night,sky,Night-time road traffic noise,Visible sky,"win_ratio, elevation, southness",2356,617,0.13169075,1.4308611e-10,0.073027029,0.19331042,7.1543053e-10
+noise_night,green_share,Night-time road traffic noise,Greenery share of green + built view,"win_ratio, elevation, southness",2304,614,-0.068154481,0.0010704964,-0.13651034,0.0073247968,0.0010704964
+noise_night,sun_winter_noon,Night-time road traffic noise,"Daylight, 21 December 12:00","win_ratio, elevation, southness",2356,617,0.13233142,1.163314e-10,0.073202913,0.19543472,6.9798839e-10
+noise_night,sun_equinox_noon,Night-time road traffic noise,"Daylight, 21 March 12:00","win_ratio, elevation, southness",2356,617,0.11790897,9.6665789e-09,0.060368496,0.17508382,3.8666316e-08
+noise_night,water,Night-time road traffic noise,Visible water,"win_ratio, elevation, southness",2356,617,0.11150388,5.8658205e-08,0.052190408,0.16997075,1.7597461e-07

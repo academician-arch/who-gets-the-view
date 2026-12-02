@@ -1,0 +1,25 @@
+key,value
+run_date,2026-12-02 15:36
+script_version,2.0.2
+data_doi,10.5281/zenodo.7788422
+data_md5,3b7915ecd5bf8e492a3e78c598b74123
+md5_expected,3b7915ecd5bf8e492a3e78c598b74123
+n_apartments_target,1000
+seed_main,42
+seed_sensitivity,2026
+n_boot,2000
+n_boot_median_regression,200
+bootstrap_unit,site
+sesoi,"{'noise_night': 3.0, 'noise_day': 3.0, 'green_share': 0.05, 'green_grey_ratio': 0.05, 'sun_winter_noon': 0.1, 'sun_equinox_noon': 0.1, 'sun_summer_noon': 0.1}"
+quick_run,False
+geometry_used,True
+coordinate_note,"site-local coordinates in metres with +y pointing north and +x east, as documented for the dataset"
+fig_dpi,300
+room_type_overrides,{}
+python,3.10.6
+numpy,1.26.2
+pandas,2.3.3
+scipy,1.15.3
+matplotlib,3.10.9
+openpyxl,3.1.5
+statsmodels (cross-check only),0.15.0

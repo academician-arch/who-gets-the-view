@@ -1,0 +1,32 @@
+Fig1_workflow
+Fig. 1. Data workflow. The upper band shows what the Swiss Dwellings dataset provides (digitised plans and precomputed simulations); the lower band and the right panel show the sampling, the variables derived from the plan geometry and the statistical analyses carried out in this study.
+
+Fig2_room_function_distributions
+Fig. 2. Distribution of the six main outcomes by room function (n = 4,406 rooms; 4,301 for greenery share). Boxes show the interquartile range and median, whiskers extend to 1.5 × IQR, and outliers are not shown. Each panel reports the share of variance explained by room function (marginal R²) and the Holm-adjusted p value of its Wald test in a mixed model with random intercepts for sites and apartments; the medians are in Table 5 and the Kruskal-Wallis tests in Table S5.
+
+Fig3_living_vs_bedroom_paired
+Fig. 3. Within-apartment comparison of the living room and the bedroom/study (n = 1,000 apartments; 989 for greenery share). (a) Matched-pairs rank-biserial correlation with 95% CI from a bootstrap that resamples sites; positive values indicate higher values in the living room, and dashed lines mark |r| = 0.10, the conventional lower bound of a small effect. (b) Share of apartments in which the living room or the bedroom/study scored higher.
+
+Fig4_example_floor_plans
+Fig. 4. Exemplar apartments at the 95th (a), 65th (b), 35th (c) and 5th (d) percentiles of the within-apartment difference in visible greenery between the living room and the bedroom/study. Each room is shaded and labelled by its median visible greenery (× 10⁻³ sr); where an apartment has several bedrooms/studies, the difference refers to their median. Grey areas are non-habitable or not in the sample. LR = living room; BR = bedroom/study; K = kitchen. Arrows indicate north.
+
+Fig5_regression_coefficients
+Fig. 5. Coefficients of the room-level mixed models with random intercepts for sites and apartments (n = 4,406 rooms in 1,000 apartments and 617 sites; 4,301 rooms for greenery share), with 95% CIs. Filled markers denote p < 0.05 after Holm adjustment across the terms of each model. View and daylight outcomes are modelled as log(1 + y); continuous predictors are standardised. R²m and R²c are the marginal and conditional R².
+
+Fig6_bedroom_quiet_view_quadrants
+Fig. 6. Night-time road traffic noise and visible greenery in bedrooms/studies (n = 2,356). Lines mark the sample medians (25.6 dB(A) and 2.41 × 10⁻³ sr); because the splits are medians, each quadrant would hold about a quarter of the rooms if noise and greenery were independent, and the labels give the observed and the expected shares. The odds ratio of the quiet-and-green combination was 0.81 (95% CI 0.65 to 1.00). Greenery is capped at the 99th percentile for display.
+
+Fig7_variance_partition
+Fig. 7. Partition of the variance of each main outcome in a mixed model with room function as fixed effect and random intercepts for sites and apartments: shares attributable to sites, apartments (one per building), room function and remaining room-level variation. View and daylight outcomes are on the log(1 + y) scale.
+
+FigS1_spearman_correlations
+Fig. S1. Spearman correlations among room-level outcomes and predictors (main sample).
+
+FigS2_model_diagnostics
+Fig. S2. Conditional residuals of the main mixed models against fitted values (top) and normal Q-Q plots (bottom).
+
+FigS3_daylight_by_time
+Fig. S3. Matched-pairs rank-biserial correlation of daylight (living room minus bedroom/study) at each simulated time step on 21 December, 21 March and 21 June, with 95% site-cluster bootstrap CIs.
+
+FigS4_window_orientation
+Fig. S4. Distribution of window length by orientation in living rooms and bedrooms/studies (main sample). Each window is assigned the direction its outer face points to, derived from the plan geometry; site-local coordinates in metres with +y pointing north and +x east, as documented for the dataset.

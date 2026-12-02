@@ -1,0 +1,15 @@
+raw_label,mapped,n_areas
+ROOM,Bedroom/study,82618
+BATHROOM,excluded,68420
+CORRIDOR,excluded,53374
+KITCHEN,Kitchen,44075
+BALCONY,excluded,43078
+LIVING_DINING,Living room,24200
+BEDROOM,Bedroom/study,22975
+STOREROOM,excluded,14344
+LIVING_ROOM,Living room,8449
+LOGGIA,excluded,4400
+DINING,Dining,1315
+WINTERGARTEN,excluded,331
+STAIRCASE,excluded,58
+KITCHEN_DINING,Kitchen,41

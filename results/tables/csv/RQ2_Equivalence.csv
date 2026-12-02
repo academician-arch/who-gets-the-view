@@ -1,0 +1,8 @@
+outcome,label,unit,median_diff,median_diff_ci90_low,median_diff_ci90_high,sesoi,equivalent_within_sesoi
+green_share,Greenery share of green + built view,share (0 to 1),-0.0072267614,-0.017731071,0,0.05,True
+sun_winter_noon,"Daylight, 21 December 12:00",klx,0.096894957,0.068788849,0.11890137,0.1,False
+sun_equinox_noon,"Daylight, 21 March 12:00",klx,0.04722558,0.027796879,0.072916066,0.1,True
+noise_night,Night-time road traffic noise,dB(A),0.56718445,0.058357239,1.1035233,3,True
+green_grey_ratio,Green-to-grey ratio,ratio,0,-0.0027903211,0,0.05,True
+sun_summer_noon,"Daylight, 21 June 12:00",klx,0,-0.010240962,0.0091624453,0.1,True
+noise_day,Daytime road traffic noise,dB(A),0.69090843,0.27020264,1.1603584,3,True

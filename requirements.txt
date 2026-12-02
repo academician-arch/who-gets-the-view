@@ -1,7 +1,8 @@
-numpy==2.2.6
+numpy==1.26.2
 pandas==2.3.3
 scipy==1.15.3
-statsmodels==0.15.0
 matplotlib==3.10.9
-openpyxl>=3.1
+openpyxl==3.1.5
 requests>=2.25
+# Optional: only used to cross-check the mixed model and the cluster-robust OLS
+statsmodels==0.15.0
