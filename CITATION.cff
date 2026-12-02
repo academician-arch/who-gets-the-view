@@ -4,6 +4,14 @@ title: "Who gets the view? Analysis code and results"
 type: software
 version: "2.0.2"
 date-released: "2026-12-02"
+doi: "10.5281/zenodo.24750405"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24750405"
+    description: "Version 2.0.2 (used in the article)"
+  - type: doi
+    value: "10.5281/zenodo.24750404"
+    description: "Concept DOI, resolves to the latest version"
 license: MIT
 repository-code: "https://github.com/academician-arch/who-gets-the-view"
 abstract: >-

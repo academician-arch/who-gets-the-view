@@ -1,5 +1,7 @@
 # Who Gets the View?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24750404.svg)](https://doi.org/10.5281/zenodo.24750404)
+
 **A data-driven analysis of daylight, nature views and quietness across room functions in residential interiors**
 
 This repository contains the analysis code, the analysis sample and the full results for the article
@@ -172,9 +174,11 @@ and quietness across room functions in residential interiors. *International Jou
 Design*. [DOI]
 
 Bal, H., Koyuncu, F., & Polat, A. I. (2026). *Who gets the view? Analysis code and results* (Version 2.0.2)
-[Computer software]. Zenodo.
+[Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24750405
 
-Each release of this repository is archived on Zenodo; `CITATION.cff` holds the citation metadata.
+Each release of this repository is archived on Zenodo. The DOI 10.5281/zenodo.24750405 identifies version 2.0.2,
+the version used in the article; the concept DOI 10.5281/zenodo.24750404 always resolves to the latest version.
+`CITATION.cff` holds the citation metadata.
 
 ## Licence
 
